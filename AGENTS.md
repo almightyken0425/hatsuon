@@ -10,7 +10,7 @@
 - Spec git 位於 `no3_product_specs/no1_pronunciation_app/`
 - Impl git 位於 `no5_product_development/no1_pronunciation_app/`
 - Design git 尚未建立
-- Module 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
@@ -19,7 +19,7 @@
 - `no1_product_initiation/`
   - 承載產品定義
 - `no2_product_planning/`
-  - 承載需求與 Product Map
+  - 承載需求、Product Map 與 [MVP 版本範圍](no2_product_planning/no3_dev_roadmap/no1_mvp_scope.md)。
 - `no3_product_specs/`
   - 承載獨立 Module Spec git
 - `no4_product_designs/`
